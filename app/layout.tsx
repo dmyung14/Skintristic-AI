@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import { roobert } from "./fonts";
 import "./globals.css";
+import Header from './components/header'
+import StoreProvider from '../redux/StoreProvider'
 
 export const metadata: Metadata = {
   title: "Skintristic",
   description: "Get tailorized skin recommendations",
+  icons: { icon: "data:," }
 };
 
 export default function RootLayout({
@@ -15,10 +18,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${roobert.variable} h-full antialiased`}
+      className={`${roobert.variable} h-full antialiased text-[#1A1B1C]`}
     >
-      <body className="min-h-full flex flex-col">
-        {children}
+      <body className="h-full overflow-hidden">
+        <StoreProvider>
+          <Header />
+          {children}
+        </StoreProvider>
       </body>
     </html>
   );

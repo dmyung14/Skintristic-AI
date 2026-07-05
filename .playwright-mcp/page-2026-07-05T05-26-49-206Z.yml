@@ -1,0 +1,26 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - link "SKINTRISTIC" [ref=f2e4] [cursor=pointer]:
+        - /url: /
+      - img "left-bracket" [ref=f2e5]
+      - paragraph [ref=f2e6]: INTRO
+      - img "left-bracket" [ref=f2e7]
+    - button "ENTER CODE"
+  - generic [ref=f2e8]:
+    - heading "Sophisticated skincare" [level=1] [ref=f2e10]:
+      - generic [ref=f2e12]: Sophisticated
+      - generic [ref=f2e14]: skincare
+    - paragraph [ref=f2e16]:
+      - text: Skintristic developed an A.I. that creates a
+      - text: highly-personalized routine tailored to
+      - text: what your skin needs.
+    - button "▶ DISCOVER A.I." [ref=f2e20] [cursor=pointer]:
+      - generic [ref=f2e22]: ▶
+      - generic [ref=f2e23]: DISCOVER A.I.
+    - generic [ref=f2e25]:
+      - link "TAKE TEST ▶":
+        - /url: /testing
+        - button "TAKE TEST ▶" [ref=f2e27] [cursor=pointer]:
+          - generic [ref=f2e28]: TAKE TEST
+          - generic [ref=f2e30]: ▶

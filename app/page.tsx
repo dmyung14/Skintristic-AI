@@ -33,14 +33,10 @@ export default function Home() {
               <span className="text-[12px] font-bold cursor-pointer">
                 ENTER EXPERIENCE
               </span>
-              <div className="w-[24px] h-[24px] border border-solid border-black rotate-45 cursor-pointer"></div>
-              <span className="absolute left-[136px] scale-[0.5] hover:scale-60 duration-300">
-                <img 
-                  src="/RightPolygon.svg" 
-                  alt="Right Arrow" 
-                  className="fill-current text-black"
-                />
-              </span>
+              <div className="relative w-[24px] h-[24px] flex items-center justify-center">
+                <div className="absolute w-[24px] h-[24px] border border-solid border-black rotate-45 cursor-pointer"></div>
+                <span className="absolute text-[10px] scale-90 cursor-pointer">▶</span>
+              </div>
             </button>
           </a>
         </div>

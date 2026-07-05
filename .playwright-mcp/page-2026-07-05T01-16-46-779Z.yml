@@ -1,0 +1,27 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "SKINTRISTIC" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - img "left-bracket" [ref=e5]
+      - paragraph [ref=e6]: INTRO
+      - img "left-bracket" [ref=e7]
+    - button "ENTER CODE"
+  - generic [ref=e9]:
+    - generic [ref=e10]:
+      - paragraph [ref=e11]: TO START ANALYSIS
+      - generic [ref=e12]:
+        - heading "Preview" [level=1] [ref=e13]
+        - img "Selected preview" [ref=e43]
+    - generic [ref=e44]:
+      - paragraph [ref=e45]: PREPARING YOUR ANALYSIS...
+      - generic [ref=e46]:
+        - img "Diamond Large" [ref=e52]
+        - img "Diamond Medium" [ref=e53]
+        - img "Diamond Small" [ref=e54]
+    - link "BACK" [ref=e38] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e39]:
+        - generic [ref=e41]: ▶
+        - generic [ref=e42]: BACK
+  - alert [ref=e55]

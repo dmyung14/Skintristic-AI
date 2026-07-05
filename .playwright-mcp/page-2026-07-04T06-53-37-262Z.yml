@@ -1,0 +1,44 @@
+- generic [active] [ref=f36e1]:
+  - generic [ref=f36e2]:
+    - generic [ref=f36e3]:
+      - link "SKINTRISTIC" [ref=f36e4] [cursor=pointer]:
+        - /url: /
+      - img "left-bracket" [ref=f36e5]
+      - paragraph [ref=f36e6]: INTRO
+      - img "left-bracket" [ref=f36e7]
+    - button "ENTER CODE"
+  - main [ref=f36e9]:
+    - generic [ref=f36e10]:
+      - generic [ref=f36e11]:
+        - heading "A.I. ANALYSIS" [level=2] [ref=f36e12]
+        - heading "DEMOGRAPHICS" [level=3] [ref=f36e13]
+        - heading "PREDICTED RACE & AGE" [level=4] [ref=f36e14]
+      - generic [ref=f36e15]:
+        - generic [ref=f36e16]:
+          - generic [ref=f36e17] [cursor=pointer]:
+            - paragraph
+            - heading "RACE" [level=4] [ref=f36e18]
+          - generic [ref=f36e19] [cursor=pointer]:
+            - paragraph
+            - heading "AGE" [level=4] [ref=f36e20]
+          - generic [ref=f36e21] [cursor=pointer]:
+            - paragraph
+            - heading "SEX" [level=4] [ref=f36e22]
+        - generic [ref=f36e23]:
+          - paragraph [ref=f36e24]: No analysis data found. Please upload an image first.
+          - button "Go to Upload Page or take a Picture with your device" [ref=f36e25]
+        - generic [ref=f36e28]:
+          - heading "RACE" [level=4] [ref=f36e29]
+          - heading "A.I. CONFIDENCE" [level=4] [ref=f36e30]
+      - generic [ref=f36e31]:
+        - link "BACK" [ref=f36e32] [cursor=pointer]:
+          - /url: /select
+          - generic [ref=f36e33]:
+            - generic [ref=f36e35]: ▶
+            - generic [ref=f36e36]: BACK
+        - paragraph [ref=f36e37]: If A.I. estimate is wrong, select the correct one.
+        - link "HOME" [ref=f36e38] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f36e39]:
+            - generic [ref=f36e40]: HOME
+            - generic [ref=f36e42]: ▶

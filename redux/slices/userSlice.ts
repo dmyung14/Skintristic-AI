@@ -13,7 +13,14 @@ export const userApi = createApi({
         body: user
       })
     }),
+    analyzeImage: builder.mutation({
+      query: (image: string) => ({
+        url: 'https://us-central1-api-skinstric-ai.cloudfunctions.net/skinstricPhaseTwo',
+        method: 'POST',
+        body: { image }
+      })
+    }),
   })
 })
 
-export const { useGetUserMutation } = userApi;
+export const { useGetUserMutation, useAnalyzeImageMutation } = userApi;

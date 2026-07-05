@@ -1,12 +1,14 @@
 import React from 'react'
+import Link from 'next/link'
 
 interface LeftButtonProps {
-  message: string
+  message: string,
+  href?: string
 }
 
-const leftButton = ({ message }: LeftButtonProps) => {
+const leftButton = ({ message, href }: LeftButtonProps) => {
   return (
-    <a className="inset-0" aria-label={message} href="/">
+    <Link className="inset-0" aria-label={message} href={href ? href : '/'}>
       <div className="relative w-12 h-12 flex items-center justify-center border border-[#1A1B1C] 
       rotate-45 scale-[1] sm:hidden">
         <span className="rotate-[-45deg] text-xs font-semibold sm:hidden">{message}</span>
@@ -18,7 +20,7 @@ const leftButton = ({ message }: LeftButtonProps) => {
         sm:block group-hover:scale-[0.92] ease duration-300">▶</span>
         <span className="text-sm font-semibold hidden sm:block ml-6">{message}</span>
       </div>
-    </a>
+    </Link>
   )
 }
 

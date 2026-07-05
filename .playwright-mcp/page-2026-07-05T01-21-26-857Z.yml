@@ -1,0 +1,41 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - link "SKINTRISTIC" [ref=f5e4] [cursor=pointer]:
+        - /url: /
+      - img "left-bracket" [ref=f5e5]
+      - paragraph [ref=f5e6]: INTRO
+      - img "left-bracket" [ref=f5e7]
+    - button "ENTER CODE"
+  - generic [ref=f5e9]:
+    - generic [ref=f5e10]:
+      - paragraph [ref=f5e11]: TO START ANALYSIS
+      - heading "Preview" [level=1] [ref=f5e13]
+    - generic [ref=f5e15]:
+      - generic [ref=f5e16]:
+        - img "Diamond Large" [ref=f5e18]
+        - img "Diamond Medium" [ref=f5e19]
+        - img "Diamond Small" [ref=f5e20]
+        - generic [ref=f5e21]:
+          - img "Camera Icon" [ref=f5e22] [cursor=pointer]
+          - generic [ref=f5e23]:
+            - paragraph [ref=f5e24]:
+              - text: ALLOW A.I.
+              - text: TO SCAN YOUR FACE
+            - img "Scan Line" [ref=f5e25]
+      - generic [ref=f5e26]:
+        - img "Diamond Large" [ref=f5e28]
+        - img "Diamond Medium" [ref=f5e29]
+        - img "Diamond Small" [ref=f5e30]
+        - generic [ref=f5e31]:
+          - img "Photo Upload Icon" [ref=f5e32] [cursor=pointer]
+          - generic [ref=f5e33]:
+            - paragraph [ref=f5e34]:
+              - text: ALLOW A.I.
+              - text: ACCESS GALLERY
+            - img "Gallery Line" [ref=f5e35] [cursor=pointer]
+    - link "BACK" [ref=f5e38] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f5e39]:
+        - generic [ref=f5e41]: ▶
+        - generic [ref=f5e42]: BACK

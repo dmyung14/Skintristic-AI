@@ -1,0 +1,25 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - link "SKINTRISTIC" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - img "left-bracket" [ref=e5]
+      - paragraph [ref=e6]: INTRO
+      - img "left-bracket" [ref=e7]
+    - button "ENTER CODE"
+  - generic [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e12]:
+        - generic [ref=e13]: TAKE PICTURE
+        - img "take-picture" [ref=e15] [cursor=pointer]
+      - generic [ref=e16]:
+        - paragraph [ref=e17]: TO GET BETTER RESULTS MAKE SURE TO HAVE
+        - generic [ref=e18]:
+          - paragraph [ref=e19]: NEUTRAL EXPRESSION
+          - paragraph [ref=e20]: FRONTAL POSE
+          - paragraph [ref=e21]: ADEQUATE LIGHTING
+    - link "BACK" [ref=e23] [cursor=pointer]:
+      - /url: /result
+      - generic [ref=e24]:
+        - generic [ref=e26]: ▶
+        - generic [ref=e27]: BACK

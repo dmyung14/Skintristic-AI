@@ -7,8 +7,8 @@ import { useAnalyzeImageMutation } from '../../redux/slices/userSlice'
 import { setAnalysis } from '../../redux/slices/analysisSlice'
 import SmallBackground from '../components/smallBackground'
 import LeftButton from '../components/leftButton'
-import RightButton from '../components/rightButton'
 import PreparingStep from '../components/preparingStep'
+import CameraModal from '../components/cameraModal'
 
 const fileToBase64 = (file: File): Promise<string> => {
   return new Promise((resolve, reject) => {
@@ -31,6 +31,7 @@ const page = () => {
   const [previewUrl, setPreviewUrl] = useState<string | null>(null)
   const [status, setStatus] = useState<Status>('idle')
   const [analyzeImage] = useAnalyzeImageMutation()
+  const [cameraModalOpen, setCameraModalOpen] = useState<boolean>(false)
 
   const handleGalleryClick = () => {
     fileInputRef.current?.click()
@@ -58,6 +59,10 @@ const page = () => {
     }
   }
 
+  const handleCameraClick = () => {
+    setCameraModalOpen(prev => !prev)
+  }
+
   return (
     <div className="h-screen overflow-hidden bg-white relative pt-16 flex flex-col">
       <div className="relative px-9 md:px-8 py-3 text-left flex flex-col flex-1 min-h-0">
@@ -83,14 +88,16 @@ const page = () => {
         ) : (
           <div className="flex-[0.4] md:flex-1 flex flex-col md:flex-row items-center
             xl:justify-center relative mb-0 md:mb-30 space-y-[-20px] md:space-y-0">
-            <div className="relative md:absolute md:left-[55%] lg:left-[50%] xl:left-[40%]
-              md:-translate-y-[0%] -translate-y-[1%] md:-translate-x-full flex flex-col items-center justify-center">
+            <div className={`relative md:absolute md:left-[55%] lg:left-[50%] xl:left-[40%]
+              md:-translate-y-[0%] -translate-y-[1%] md:-translate-x-full flex flex-col items-center justify-center
+              ${cameraModalOpen && 'z-20'}`}>
               <div className="w-[270px] h-[270px] md:w-[482px] md:h-[482px]"></div>
               <SmallBackground />
               <div className="absolute inset-0 flex flex-col items-center justify-center">
                 <img
                   src="/camera.svg"
                   alt="Camera Icon"
+                  onClick={handleCameraClick}
                   className="absolute w-[100px] h-[100px] md:w-[136px] md:h-[136px] hover:scale-108 duration-700
                   ease-in-out cursor-pointer bg-transparent"
                 />
@@ -108,10 +115,12 @@ const page = () => {
                   />
                 </div>
               </div>
+              {cameraModalOpen && <CameraModal />}
             </div>
-            <div className="relative md:absolute md:left-[45%] lg:left-[50%] xl:left-[55%]
-              mt-12 md:mt-0 md:-translate-y-[0%] -translate-y-[10%] transition-opacity duration-300 opacity-100
-              flex flex-col items-center justify-center">
+            <div className={`relative md:absolute md:left-[45%] lg:left-[50%] xl:left-[55%]
+              mt-12 md:mt-0 md:-translate-y-[0%] -translate-y-[10%] transition-opacity duration-300
+              flex flex-col items-center justify-center
+              ${cameraModalOpen && 'opacity-50'}`}>
               <div className="w-[270px] h-[270px] md:w-[482px] md:h-[482px]"></div>
               <SmallBackground />
               <div className="absolute inset-0 flex flex-col items-center justify-center">

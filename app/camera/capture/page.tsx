@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation'
 import { useDispatch } from 'react-redux'
 import { useAnalyzeImageMutation } from '@/redux/slices/userSlice'
 import { setAnalysis } from '@/redux/slices/analysisSlice'
+import { setPhotoTaken as setPhotoTakenUi } from '@/redux/slices/cameraUiSlice'
 import LeftButton from '@/app/components/leftButton'
 import PhotoCaptured from '@/app/components/photoCaptured'
 import CameraDataLoading from '@/app/components/cameraDataLoading'
@@ -18,6 +19,13 @@ const page = () => {
   const [photoTaken, setPhotoTaken] = useState(false)
   const [capturedImage, setCapturedImage] = useState<string | null>(null)
   const [isLoading, setIsLoading] = useState(false)
+
+  useEffect(() => {
+    dispatch(setPhotoTakenUi(photoTaken))
+    return () => {
+      dispatch(setPhotoTakenUi(false))
+    }
+  }, [photoTaken, dispatch])
 
   useEffect(() => {
     let stream: MediaStream | null = null
@@ -75,13 +83,13 @@ const page = () => {
   }
 
   return (
-    <div className="h-[90vh] w-screen pt-[64px]">
+    <div className="h-screen w-screen">
       {isLoading && (
         <div className="fixed inset-0 flex items-center justify-center z-50">
           <CameraDataLoading />
         </div>
       )}
-      <div className="relative h-[92vh] w-screen overflow-hidden bg-gray-900">
+      <div className="relative h-screen w-screen overflow-hidden bg-gray-900">
         <div className="absolute inset-0 z-10">
           <video
             ref={videoRef}

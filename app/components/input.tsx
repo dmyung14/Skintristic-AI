@@ -47,8 +47,8 @@ const Input = ({ onStatusChange }: InputProps) => {
 
   return (
     <>
-      <p className="text-sm text-gray-400 tracking-wider uppercase mb-1">
-        CLICK TO TYPE
+      <p className="text-sm text-[#1A1B1C] tracking-wider uppercase mb-1">
+        {step === 'name' ? 'CLICK TO TYPE' : 'WHERE ARE YOU FROM?'}
       </p>
       <form
         className="relative z-10"
@@ -64,7 +64,7 @@ const Input = ({ onStatusChange }: InputProps) => {
         <input
           className="text-5xl sm:text-6xl font-normal text-center bg-transparent
           border-b border-black focus:outline-none appearance-none w-[372px] sm:w-[432px]
-          pt-1 tracking-[-0.07em] leading-[64px] text-[#1A1B1C] z-10"
+          pt-1 tracking-[-0.07em] leading-[64px] text-[#1A1B1C] placeholder:text-[#1A1B1C] z-10"
           type="text"
           name={step}
           placeholder={step === 'name' ? 'Introduce Yourself' : 'Your City Name'}

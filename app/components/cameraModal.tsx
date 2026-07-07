@@ -1,7 +1,11 @@
 import React from 'react'
 import { useRouter } from 'next/navigation'
 
-const cameraModal = () => {
+interface CameraModalProps {
+  onDeny: () => void
+}
+
+const cameraModal = ({ onDeny }: CameraModalProps) => {
 
   const router = useRouter()
 
@@ -16,7 +20,9 @@ const cameraModal = () => {
           ALLOW A.I. TO ACCESS YOUR CAMERA
         </h2>
         <div className="flex mt-4 border-t border-[#FCFCFC] pt-2">
-          <button className="px-7 md:translate-x-45 text-[#fcfcfca1] font-normal text-sm 
+          <button
+            onClick={onDeny}
+            className="px-7 md:translate-x-45 text-[#fcfcfca1] font-normal text-sm
             leading-4 tracking-tight cursor-pointer hover:text-gray-500">
             DENY
           </button>

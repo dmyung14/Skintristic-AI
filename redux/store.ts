@@ -1,6 +1,7 @@
 import { configureStore } from "@reduxjs/toolkit";
 import {userApi} from "./slices/userSlice";
 import analysisReducer from "./slices/analysisSlice";
+import cameraUiReducer from "./slices/cameraUiSlice";
 
 export const ANALYSIS_STORAGE_KEY = "skinstric-analysis";
 
@@ -9,6 +10,7 @@ export const makeStore = () => {
     reducer: {
       [userApi.reducerPath]: userApi.reducer,
       analysis: analysisReducer,
+      cameraUi: cameraUiReducer,
     },
     middleware: (getDefaultMiddleware) =>
       getDefaultMiddleware().concat(userApi.middleware),

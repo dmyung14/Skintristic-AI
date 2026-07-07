@@ -115,7 +115,7 @@ const page = () => {
                   />
                 </div>
               </div>
-              {cameraModalOpen && <CameraModal />}
+              {cameraModalOpen && <CameraModal onDeny={() => setCameraModalOpen(false)} />}
             </div>
             <div className={`relative md:absolute md:left-[45%] lg:left-[50%] xl:left-[55%]
               mt-12 md:mt-0 md:-translate-y-[0%] -translate-y-[10%] transition-opacity duration-300
